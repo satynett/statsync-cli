@@ -1,0 +1,13 @@
+{
+  "beds": [
+    {
+      "id": 1,
+      "isAvailable": false
+    },
+    {
+      "id": 2,
+      "isAvailable": true
+    }
+  ],
+  "oxygen": 90
+}
