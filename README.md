@@ -1,0 +1,1 @@
+# statsync-cli
